@@ -11,7 +11,7 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.png', 'logo.png', 'logo sem fundo-copia.png', 'saderi-logo.png'],
+      includeAssets: ['favicon.png', 'logo.png', 'logo sem fundo-copia.png'],
       manifest: {
         name: 'Jackie Clean',
         short_name: 'Jackie',
