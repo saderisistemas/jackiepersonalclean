@@ -1,0 +1,6 @@
+src/components/ClientDetailsModal.tsx(3,1): error TS6133: 'supabase' is declared but its value is never read.
+src/components/ClientDetailsModal.tsx(4,1): error TS6133: 'toast' is declared but its value is never read.
+src/components/ClientDetailsModal.tsx(4,23): error TS2307: Cannot find module 'sonner' or its corresponding type declarations.
+src/components/ClientDetailsModal.tsx(15,10): error TS6133: 'formatDate' is declared but its value is never read.
+src/hooks/useCrmData.ts(3,10): error TS2305: Module '"../lib/utils"' has no exported member 'parseDataGenerico'.
+src/hooks/useCrmData.ts(3,29): error TS2305: Module '"../lib/utils"' has no exported member 'parseDataAgendada'.

@@ -1,0 +1,17 @@
+src/components/Charts.tsx(94,28): error TS6133: 'entry' is declared but its value is never read.
+src/components/DatePicker.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/KpiCard.tsx(1,58): error TS2307: Cannot find module './Card' or its corresponding type declarations.
+src/components/KpiCard.tsx(3,20): error TS2307: Cannot find module '../../lib/utils-css' or its corresponding type declarations.
+src/components/ui/Badge.tsx(2,20): error TS2307: Cannot find module '../lib/utils-css' or its corresponding type declarations.
+src/components/ui/Card.tsx(2,20): error TS2307: Cannot find module '../lib/utils-css' or its corresponding type declarations.
+src/components/ui/Modal.tsx(3,20): error TS2307: Cannot find module '../lib/utils-css' or its corresponding type declarations.
+src/components/ui/Table.tsx(2,20): error TS2307: Cannot find module '../lib/utils-css' or its corresponding type declarations.
+src/hooks/useCrmData.ts(1,31): error TS6133: 'useMemo' is declared but its value is never read.
+src/hooks/useCrmData.ts(4,48): error TS6133: 'parseOrcamento' is declared but its value is never read.
+src/hooks/useCrmData.ts(5,1): error TS6192: All imports in import declaration are unused.
+src/lib/supabase.ts(3,33): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/supabase.ts(4,37): error TS2339: Property 'env' does not exist on type 'ImportMeta'.
+src/lib/utils.ts(1,36): error TS6133: 'isFuture' is declared but its value is never read.
+src/lib/utils.ts(1,46): error TS6133: 'setYear' is declared but its value is never read.
+src/lib/utils.ts(1,55): error TS6133: 'getYear' is declared but its value is never read.
+src/pages/DashboardHome.tsx(5,29): error TS6133: 'OverviewBarChart' is declared but its value is never read.
