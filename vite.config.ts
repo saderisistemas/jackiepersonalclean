@@ -7,7 +7,6 @@ import { VitePWA } from 'vite-plugin-pwa'
 export default defineConfig({
   plugins: [
     react(),
-    // @ts-expect-error Tailwind plugin type mismatch with Vite 6
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
